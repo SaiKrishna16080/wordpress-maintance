@@ -28,22 +28,6 @@ wp-maintenance/
 
 ---
 
-## How to Use
-
-### Option 1 — Open directly in browser
-Just double-click `index.html`. No build step required. All dependencies load from CDN.
-
-### Option 2 — Serve locally (recommended)
-```bash
-# Python
-python3 -m http.server 8080
-
-# Node
-npx serve .
-```
-Then open: `http://localhost:8080`
-
----
 
 ## Workflow
 
